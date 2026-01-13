@@ -31,3 +31,95 @@ The webshop has the following basic functionalities:
 ### **3. Shipping Cost Changes**
 
 **Requirement:** Free shipping for orders above a certain amount. Orders below this amount will incur a shipping fee.
+
+
+
+
+
+
+
+
+# Solution
+## 1.	Product Rating System
+### Requirement: Users can rate products with a 5-star system and add written feedback.
+
+### Questions:
+________________________________________
+
+**i.	Who is allowed to rate a product?**
+
+•	Only logged-in users?
+
+•	Only users who purchased the product?
+
+•	Can a user rate the same product more than once?
+
+**ii.	How are ratings calculated and displayed?**
+
+•	Is the average rating updated in real time?
+
+•	How many decimal places are shown?
+
+•	Are old ratings recalculated if a review is edited or deleted?
+
+**iii.	What validation rules apply to written feedback?**
+
+•	Is the comment mandatory or optional?
+
+•	Do upper and lower character limit exists?
+
+•	Is inappropriate language filtered or moderated?
+
+________________________________________
+
+**2.	Age Verification for Alcoholic Products**
+
+**Requirement: A modal asks users if they are 18+ before accessing alcoholic products.**
+**Questions:**
+
+**i.	How is age verification enforced?**
+
+•	Is it a simple “Yes/No” confirmation or an actual age/date input?
+
+•	Is the age checked only once or every time the category is accessed?
+
+
+**ii.	What happens if the user is under 18?**
+
+•	Is access permanently blocked or only for the session?
+
+•	Is a message shown explaining the restriction?
+
+**iii.	How is age verification stored and reused?**
+
+•	Is the result saved in the user profile, cookies, or session storage?
+
+•	What happens if the user logs out, clears cookies, or switches devices?
+________________________________________
+
+**3.	Shipping Cost Changes**
+
+**Requirement: Free shipping above a certain order amount; otherwise, a shipping fee applies.**
+
+**Questions:**
+
+**i.	What is the exact free shipping threshold?**
+
+•	Is it inclusive or exclusive (e.g., free at exactly €50 or only above €50)?
+
+•	Is the threshold configurable?
+
+
+**ii.	How and where is the shipping cost shown?**
+
+•	Is it available in the basket before checkout?
+
+•	Is it recalculated dynamically when the items are added or removed?
+
+**iii.	How do edge cases affect shipping cost calculation?**
+
+•	What happens with discounts, coupons, or refunds?
+
+•	Is shipping recalculated if the total drops below the threshold after a change?
+
+
